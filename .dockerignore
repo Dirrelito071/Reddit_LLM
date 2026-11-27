@@ -1,0 +1,7 @@
+# Keep local databases and SQLite sidecar files out of Docker build contexts.
+reddit_posts.db*
+*.db
+*.db-*
+*.sqlite
+*.sqlite-*
+*.sqlite3*
